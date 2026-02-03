@@ -6,17 +6,21 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		5B5BE5612F31E05C007D2ED7 /* CoreDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B5BE5602F31E05C007D2ED7 /* CoreDataManager.swift */; };
+		5B5BE5682F31E36E007D2ED7 /* SmartTaskModel.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 5B5BE5662F31E36E007D2ED7 /* SmartTaskModel.xcdatamodeld */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		5B5BE5462F31DAA0007D2ED7 /* Smart_Task.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Smart_Task.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5B5BE55C2F31DFB3007D2ED7 /* TaskEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskEntity.swift; sourceTree = "<group>"; };
+		5B5BE5602F31E05C007D2ED7 /* CoreDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataManager.swift; sourceTree = "<group>"; };
+		5B5BE5622F31E05F007D2ED7 /* Smart_Task-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Smart_Task-Bridging-Header.h"; sourceTree = "<group>"; };
+		5B5BE5632F31E117007D2ED7 /* TaskViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskViewModel.swift; sourceTree = "<group>"; };
+		5B5BE5642F31E12C007D2ED7 /* TaskListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskListViewController.swift; sourceTree = "<group>"; };
+		5B5BE5652F31E13A007D2ED7 /* AddTaskViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTaskViewController.swift; sourceTree = "<group>"; };
+		5B5BE5672F31E36E007D2ED7 /* SmartTaskModel.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = SmartTaskModel.xcdatamodel; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		5B5BE5482F31DAA0007D2ED7 /* Smart_Task */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Smart_Task;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		5B5BE5432F31DAA0007D2ED7 /* Frameworks */ = {
@@ -32,8 +36,12 @@
 		5B5BE53D2F31DAA0007D2ED7 = {
 			isa = PBXGroup;
 			children = (
-				5B5BE5482F31DAA0007D2ED7 /* Smart_Task */,
+				5B5BE55B2F31DED2007D2ED7 /* Resources */,
+				5B5BE5592F31DEBB007D2ED7 /* CoreData */,
+				5B5BE5582F31DEA1007D2ED7 /* ViewModel */,
+				5B5BE5572F31DE9D007D2ED7 /* Model */,
 				5B5BE5472F31DAA0007D2ED7 /* Products */,
+				5B5BE55A2F31DEC5007D2ED7 /* Views */,
 			);
 			sourceTree = "<group>";
 		};
@@ -43,6 +51,48 @@
 				5B5BE5462F31DAA0007D2ED7 /* Smart_Task.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		5B5BE5572F31DE9D007D2ED7 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				5B5BE55C2F31DFB3007D2ED7 /* TaskEntity.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		5B5BE5582F31DEA1007D2ED7 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				5B5BE5632F31E117007D2ED7 /* TaskViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		5B5BE5592F31DEBB007D2ED7 /* CoreData */ = {
+			isa = PBXGroup;
+			children = (
+				5B5BE5602F31E05C007D2ED7 /* CoreDataManager.swift */,
+				5B5BE5662F31E36E007D2ED7 /* SmartTaskModel.xcdatamodeld */,
+				5B5BE5622F31E05F007D2ED7 /* Smart_Task-Bridging-Header.h */,
+			);
+			path = CoreData;
+			sourceTree = "<group>";
+		};
+		5B5BE55A2F31DEC5007D2ED7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5B5BE5652F31E13A007D2ED7 /* AddTaskViewController.swift */,
+				5B5BE5642F31E12C007D2ED7 /* TaskListViewController.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5B5BE55B2F31DED2007D2ED7 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Resources;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +109,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				5B5BE5482F31DAA0007D2ED7 /* Smart_Task */,
 			);
 			name = Smart_Task;
 			packageProductDependencies = (
@@ -82,6 +129,7 @@
 				TargetAttributes = {
 					5B5BE5452F31DAA0007D2ED7 = {
 						CreatedOnToolsVersion = 26.2;
+						LastSwiftMigration = 2620;
 					};
 				};
 			};
@@ -119,6 +167,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5B5BE5682F31E36E007D2ED7 /* SmartTaskModel.xcdatamodeld in Sources */,
+				5B5BE5612F31E05C007D2ED7 /* CoreDataManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -249,6 +299,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
@@ -269,6 +320,8 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "CoreData/Smart_Task-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -280,6 +333,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
@@ -300,6 +354,7 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "CoreData/Smart_Task-Bridging-Header.h";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -328,6 +383,19 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		5B5BE5662F31E36E007D2ED7 /* SmartTaskModel.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				5B5BE5672F31E36E007D2ED7 /* SmartTaskModel.xcdatamodel */,
+			);
+			currentVersion = 5B5BE5672F31E36E007D2ED7 /* SmartTaskModel.xcdatamodel */;
+			path = SmartTaskModel.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = 5B5BE53E2F31DAA0007D2ED7 /* Project object */;
 }
